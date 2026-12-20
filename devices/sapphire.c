@@ -21,6 +21,6 @@ void apply_patches(void)
 
 uint8_t usbdl_detect_key(void)
 {
-    // Force hacked USBDL for now.
+    // Never enter USB download mode.
     return 0;
 }
